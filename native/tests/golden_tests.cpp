@@ -34,10 +34,8 @@ namespace websocket = boost::beast::websocket;
 
 namespace {
 
-const std::filesystem::path kFixtures = MANUS_FIXTURES_DIR;
-
 json load(const std::string& name) {
-    std::ifstream in(kFixtures / "golden" / name, std::ios::binary);
+    std::ifstream in(manus::test::fixtures_dir() / "golden" / name, std::ios::binary);
     if (!in) throw std::runtime_error("missing golden file " + name + " (run tools/record-golden.ts)");
     return json::parse(in);
 }
@@ -180,7 +178,7 @@ namespace {
 struct GoldenServer {
     GoldenServer()
         : pairing(load_pairing()),
-          app(sink, pairing, logger, kFixtures / "http-root" / "public"),
+          app(sink, pairing, logger, manus::test::fixtures_dir() / "http-root" / "public"),
           server(app, logger) {}
 
     auth::Pairing load_pairing() {

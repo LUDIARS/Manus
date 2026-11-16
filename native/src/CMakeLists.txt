@@ -16,6 +16,7 @@ add_library(manus_core STATIC
   ws/session.cpp
   http/url.cpp
   http/api.cpp
+  http/file_time.cpp
   http/static_files.cpp
   log/jsonl_record.cpp)
 target_include_directories(manus_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})

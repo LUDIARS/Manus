@@ -1,10 +1,10 @@
 #include "http/static_server.hpp"
 
-#include <chrono>
 #include <system_error>
 
 #include <lorica/input_budget.hpp>
 
+#include "http/file_time.hpp"
 #include "http/static_files.hpp"
 
 namespace manus::http {
@@ -15,8 +15,7 @@ constexpr const char* kCacheControl = "no-store, no-cache, must-revalidate";
 std::int64_t mtime_ms(const std::filesystem::path& path, std::error_code& ec) {
     const auto ftime = std::filesystem::last_write_time(path, ec);
     if (ec) return 0;
-    const auto sys = std::chrono::file_clock::to_sys(ftime);
-    return std::chrono::duration_cast<std::chrono::milliseconds>(sys.time_since_epoch()).count();
+    return file_time_to_epoch_ms(ftime);
 }
 
 }  // namespace

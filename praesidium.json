@@ -1,0 +1,1061 @@
+{
+  "version": 1,
+  "native": [
+    {
+      "file": "native/fuzz/fuzz_config.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/fuzz/fuzz_http_request.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/fuzz/fuzz_pair_body.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/fuzz/fuzz_url.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/fuzz/fuzz_ws_message.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/fuzz/regression_main.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/app/cli.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/src/app/main.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/src/app/manus_app.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/src/auth/pairing.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/auth/pairing_store.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/config/config.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/config/config_loader.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/crypto/crypto.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/http/api.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/http/file_time.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/http/static_files.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/http/static_server.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/http/url.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/batch_dispatch.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/command.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/input_plan.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/jis_vk_map.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/keyboard.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/mouse.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/unavailable_input_sink.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/inject/win32_input_sink.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/log/jsonl_logger.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/log/jsonl_record.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/platform/environment.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/platform/file_read.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/transport/http_connection.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/src/transport/server.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/src/transport/ws_connection.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/src/util/bounded_json.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/util/js_number.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/util/utf.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/ws/protocol.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/src/ws/session.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/api_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/app_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/tests/batch_dispatch_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/config_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/file_time_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/golden_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/tests/input_plan_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/jis_vk_map_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/keyboard_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/log_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/lorica_applied_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "MANUS_LORICA_EXPECT_EXTENDED=0",
+        "MANUS_LORICA_EXPECT_FORTIFY=0"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/pairing_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/protocol_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/server_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "BOOST_ASIO_NO_DEPRECATED"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3",
+        "odeum-boost-1-87-0"
+      ]
+    },
+    {
+      "file": "native/tests/session_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/static_files_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/test_main.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/url_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/util_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    },
+    {
+      "file": "native/tests/win32_input_sink_tests.cpp",
+      "standard": "c++20",
+      "includes": [
+        "native/src",
+        "native/tests"
+      ],
+      "defines": [
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN",
+        "_WIN32_WINNT=0x0A00"
+      ],
+      "packages": [
+        "lorica-5e8281b",
+        "odeum-json-3-11-3",
+        "odeum-openssl-3"
+      ]
+    }
+  ],
+  "web": []
+}

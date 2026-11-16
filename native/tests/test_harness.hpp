@@ -3,6 +3,7 @@
 // Minimal test harness (no third-party test framework). Each test file defines
 // TEST_CASE functions; test_main.cpp runs them all and returns non-zero on failure.
 
+#include <filesystem>
 #include <functional>
 #include <iostream>
 #include <sstream>
@@ -18,6 +19,11 @@ struct TestCase {
 
 std::vector<TestCase>& registry();
 void record_failure(const char* file, int line, const std::string& message);
+
+// tests/fixtures, given on the command line as `--fixtures <dir>` (tests/CMakeLists.txt
+// passes it to every test; the location is not compiled in). Records a failure and
+// returns an empty path when the argument was not given.
+const std::filesystem::path& fixtures_dir();
 
 struct Registrar {
     Registrar(const char* name, std::function<void()> body) { registry().push_back({name, std::move(body)}); }

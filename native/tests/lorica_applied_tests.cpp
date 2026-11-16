@@ -18,9 +18,12 @@
 // The header uses #pragma once and #undefs its helper macros, so it leaves no macro
 // to test with #ifdef. Its lasting mark is a declaration: it declares ::strcpy (as
 // deprecated) ahead of the unit's first line. Before any #include here, ::strcpy is
-// declared only if the header was force-included. The lookup below finds either
-// ::strcpy (the non-template wins) or the fallback template, which returns
-// probe::absent; the deprecation is silenced only for this unevaluated probe.
+// declared only if the header was force-included. The probe declares a stand-in of
+// the same name and parameter types in another namespace and asks overload resolution
+// for the call: with ::strcpy visible the two tie and the call is ambiguous, so SFINAE
+// drops the stand-in-only branch; without it the stand-in is chosen. An ambiguous call
+// selects no function, so the deprecation never fires and no warning-suppression
+// directive is needed (Praesidium's native.analysis-suppression; -Werror builds pass).
 // The name is spelled through a macro, as <lorica/unsafe_api.hpp> itself does, so that
 // no line reads like a call to it: nothing here calls the function, the probe only asks
 // which declaration lookup finds (Praesidium's text rule native.unbounded-copy looks for
@@ -28,33 +31,24 @@
 #define MANUS_LORICA_PROBE_UNSAFE_NAME(a, b) a##b
 namespace manus_lorica_probe {
 struct absent {};
-template <class... Args>
-absent MANUS_LORICA_PROBE_UNSAFE_NAME(str, cpy)(Args...);
-template <class T>
-T make();  // only named in decltype (like std::declval, which needs a header)
-template <class T, class U>
-struct same {
-    static constexpr bool value = false;
-};
-template <class T>
-struct same<T, T> {
-    static constexpr bool value = true;
-};
+absent MANUS_LORICA_PROBE_UNSAFE_NAME(str, cpy)(char*, const char*);
 }  // namespace manus_lorica_probe
 
 namespace manus_lorica_probe_lookup {
 using namespace manus_lorica_probe;
-#if defined(__GNUC__)
-#pragma GCC diagnostic push
-#pragma GCC diagnostic ignored "-Wdeprecated-declarations"
-#endif
-inline constexpr bool unsafe_api_declared_before_first_line =
-    !manus_lorica_probe::same<
-        decltype(MANUS_LORICA_PROBE_UNSAFE_NAME(str, cpy)(make<char*>(), make<const char*>())),
-        manus_lorica_probe::absent>::value;
-#if defined(__GNUC__)
-#pragma GCC diagnostic pop
-#endif
+template <class T>
+T make();  // only named in decltype (like std::declval, which needs a header)
+// true when only the stand-in is a candidate. With ::strcpy also visible the call is
+// ambiguous, the default template argument fails to substitute and (...) is taken.
+template <class C, class = decltype(MANUS_LORICA_PROBE_UNSAFE_NAME(str, cpy)(make<C*>(), make<const C*>()))>
+constexpr bool stand_in_only(int) {
+    return true;
+}
+template <class C>
+constexpr bool stand_in_only(...) {
+    return false;
+}
+inline constexpr bool unsafe_api_declared_before_first_line = !stand_in_only<char>(0);
 }  // namespace manus_lorica_probe_lookup
 #undef MANUS_LORICA_PROBE_UNSAFE_NAME
 
@@ -97,6 +91,8 @@ TEST_CASE(unsafe_api_header_is_force_included) {
 
 TEST_CASE(standard_library_hardening_matches_the_profile) {
     constexpr bool extended = MANUS_LORICA_EXPECT_EXTENDED != 0;
+    // Not every standard library branch below compares it.
+    (void)extended;
 #if MANUS_LORICA_MSVC
     // MSVC: the baseline (/GS /sdl /guard:cf) defines no macro; EXTENDED defines the
     // STL hardening switches for C++. Not run in the cloud (no MSVC there).
@@ -141,7 +137,6 @@ TEST_CASE(standard_library_hardening_matches_the_profile) {
 #elif defined(__GLIBCXX__)
     // libstdc++: the assertions are the whole hardened mode; EXTENDED adds only
     // compiler flags, which the compile_commands test checks.
-    (void)extended;
 #else
     CHECK(!"unknown standard library: Lorica supports libstdc++ and libc++ here");
 #endif

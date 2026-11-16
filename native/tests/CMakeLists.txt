@@ -8,9 +8,8 @@ set(MANUS_FIXTURES_DIR ${CMAKE_CURRENT_SOURCE_DIR}/fixtures)
 function(manus_add_test name)
   add_executable(manus_${name}_tests ${name}_tests.cpp)
   target_link_libraries(manus_${name}_tests PRIVATE manus_test_main ${ARGN})
-  target_compile_definitions(manus_${name}_tests PRIVATE MANUS_FIXTURES_DIR="${MANUS_FIXTURES_DIR}")
   manus_target(manus_${name}_tests)
-  add_test(NAME manus.${name} COMMAND manus_${name}_tests)
+  add_test(NAME manus.${name} COMMAND manus_${name}_tests --fixtures ${MANUS_FIXTURES_DIR})
   set_tests_properties(manus.${name} PROPERTIES TIMEOUT 120)
 endfunction()
 
@@ -34,6 +33,7 @@ manus_add_test(protocol manus_core)
 manus_add_test(session manus_core)
 manus_add_test(app manus_app manus_boost)
 manus_add_test(static_files manus_core manus_io)
+manus_add_test(file_time manus_core)
 # Compatibility with the Node implementation (fixtures/golden, made by tools/record-golden.ts).
 manus_add_test(golden manus_app manus_boost)
 
